@@ -11,6 +11,8 @@ import java.util.concurrent.atomic.AtomicLong
 @SpringBootApplication
 class Application {
     @Bean fun clock() = ScenarioClock()
+
+
 }
 
 /** Ordinary Moscow clock; only the protected verifier fixes it temporarily. */
